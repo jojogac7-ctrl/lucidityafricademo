@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucidity Africa Events | Elegant Event Planners in Nairobi, Kenya</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ivory:     #FAF8F4;
+    --cream:     #F4EFE6;
+    --champagne: #EAD9BE;
+    --sage:      #A8B89A;
+    --sage-dark: #7A9168;
+    --sage-pale: #E6EDE1;
+    --rose:      #D9B4A8;
+    --rose-pale: #F5EAE6;
+    --blush:     #EDD5CC;
+    --brown:     #5C4A3A;
+    --muted:     #8C7B6E;
+    --white:     #FFFFFF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--ivory);
+    color: var(--brown);
+    overflow-x: hidden;
+  }
+
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 4rem;
+    background: rgba(250,248,244,0.94);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(168,184,154,0.25);
+  }
+
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--brown);
+    text-decoration: none;
+  }
+
+  .nav-logo span { color: var(--sage-dark); font-style: italic; }
+
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+
+  .nav-links a {
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--sage-dark); }
+
+  .nav-cta {
+    background: var(--sage) !important;
+    color: var(--white) !important;
+    padding: 0.6rem 1.5rem;
+    font-weight: 500 !important;
+    border-radius: 2px;
+  }
+
+  .nav-cta:hover { background: var(--sage-dark) !important; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 5fr 4fr;
+    padding-top: 75px;
+    background: var(--ivory);
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem 4rem 5rem 5rem;
+  }
+
+  .hero-tag {
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+    margin-bottom: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .hero-tag::before {
+    content: '';
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: var(--sage);
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.8rem;
+    font-weight: 400;
+    line-height: 1.08;
+    color: var(--brown);
+    margin-bottom: 1.8rem;
+  }
+
+  .hero h1 em { font-style: italic; color: var(--sage-dark); }
+
+  .hero-sub {
+    font-size: 0.92rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 420px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--sage);
+    color: var(--white);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background 0.2s;
+    display: inline-block;
+  }
+
+  .btn-primary:hover { background: var(--sage-dark); }
+
+  .btn-outline {
+    border: 1.5px solid var(--rose);
+    color: var(--brown);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { background: var(--rose-pale); }
+
+  .hero-stats {
+    display: flex;
+    gap: 3rem;
+    margin-top: 3.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--champagne);
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: var(--sage-dark);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.35rem;
+  }
+
+  .hero-right {
+    background: var(--cream);
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 3px;
+    position: relative;
+  }
+
+  .hero-img-1 {
+    background: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80') center/cover;
+  }
+
+  .hero-img-2 {
+    background: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80') center/cover;
+  }
+
+  /* RIBBON */
+  .ribbon {
+    background: var(--sage-pale);
+    padding: 0.9rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-top: 1px solid rgba(168,184,154,0.3);
+    border-bottom: 1px solid rgba(168,184,154,0.3);
+  }
+
+  .ribbon-inner {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* SECTIONS */
+  .section { padding: 7rem 5rem; }
+
+  .section-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 1.8rem;
+    height: 1px;
+    background: var(--sage);
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1.18;
+    color: var(--brown);
+    max-width: 520px;
+    margin-bottom: 1rem;
+  }
+
+  .section-title em { font-style: italic; color: var(--sage-dark); }
+
+  .section-body {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.95;
+    max-width: 480px;
+    margin-bottom: 3rem;
+  }
+
+  /* SERVICES */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .service-card {
+    background: var(--white);
+    border: 1px solid var(--champagne);
+    padding: 3rem 2.5rem;
+    border-radius: 2px;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+
+  .service-card:hover { border-color: var(--sage); transform: translateY(-3px); }
+
+  .service-icon {
+    width: 48px; height: 48px;
+    background: var(--sage-pale);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .service-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    color: rgba(168,184,154,0.2);
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+
+  .service-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 0.8rem;
+  }
+
+  .service-desc {
+    font-size: 0.83rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.85;
+  }
+
+  /* EVENTS */
+  .events-section { background: var(--rose-pale); padding: 7rem 5rem; }
+
+  .events-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 3.5rem;
+  }
+
+  .event-card {
+    position: relative;
+    aspect-ratio: 2/3;
+    overflow: hidden;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .event-img {
+    width: 100%; height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.5s;
+  }
+
+  .event-card:hover .event-img { transform: scale(1.05); }
+
+  .event-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(92,74,58,0.82) 0%, transparent 55%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem 1.2rem;
+  }
+
+  .event-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+  }
+
+  .event-sub {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+  }
+
+  /* PACKAGES */
+  .packages-section { padding: 7rem 5rem; background: var(--cream); }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .pkg-card {
+    background: var(--white);
+    border: 1px solid var(--champagne);
+    padding: 2.5rem 2rem;
+    border-radius: 4px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .pkg-card:hover { border-color: var(--sage); transform: translateY(-3px); }
+
+  .pkg-card.featured-pkg {
+    background: var(--sage-pale);
+    border: 2px solid var(--sage);
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+    padding: 3rem;
+  }
+
+  .pkg-badge {
+    display: inline-block;
+    background: var(--sage);
+    color: var(--white);
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.9rem;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+  }
+
+  .pkg-type {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .pkg-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .pkg-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid rgba(168,184,154,0.3);
+    gap: 1rem;
+  }
+
+  .pkg-tier { font-size: 0.82rem; color: var(--muted); }
+
+  .pkg-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--sage-dark);
+    white-space: nowrap;
+  }
+
+  .pkg-includes {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+  }
+
+  .pkg-includes li {
+    font-size: 0.82rem;
+    font-weight: 300;
+    color: var(--muted);
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    line-height: 1.5;
+  }
+
+  .pkg-includes li::before {
+    content: '✿';
+    color: var(--sage);
+    font-size: 0.6rem;
+    margin-top: 0.2rem;
+    flex-shrink: 0;
+  }
+
+  /* ABOUT */
+  .about-section {
+    padding: 7rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .about-imgs {
+    position: relative;
+    height: 580px;
+  }
+
+  .about-img-main {
+    position: absolute;
+    top: 0; left: 0;
+    width: 72%; height: 80%;
+    background: url('https://images.unsplash.com/photo-1478146059778-26028b07395a?w=600&q=80') center/cover;
+    border-radius: 4px;
+  }
+
+  .about-img-accent {
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 52%; height: 48%;
+    background: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=400&q=80') center/cover;
+    border-radius: 4px;
+    border: 4px solid var(--ivory);
+  }
+
+  .about-badge {
+    position: absolute;
+    top: 52%; left: 54%;
+    transform: translate(-50%, -50%);
+    background: var(--rose);
+    width: 88px; height: 88px;
+    border-radius: 50%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    border: 3px solid var(--white);
+    z-index: 2;
+  }
+
+  .about-badge-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--white);
+    line-height: 1;
+  }
+
+  .about-badge-label {
+    font-size: 0.55rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+    margin-top: 2px;
+  }
+
+  .founders {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .founder {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: var(--sage-pale);
+    padding: 0.8rem 1.2rem;
+    border-radius: 40px;
+  }
+
+  .founder-av {
+    width: 40px; height: 40px;
+    background: var(--sage);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--white);
+  }
+
+  .founder-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    color: var(--brown);
+  }
+
+  .founder-role {
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+  }
+
+  /* TESTIMONIALS */
+  .testimonials-section { padding: 7rem 5rem; }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .testi-card {
+    background: var(--white);
+    border: 1px solid var(--champagne);
+    padding: 2.5rem;
+    border-radius: 4px;
+    position: relative;
+  }
+
+  .testi-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    color: var(--champagne);
+    position: absolute;
+    top: 0.5rem; left: 1.5rem;
+    line-height: 1;
+  }
+
+  .testi-stars { color: var(--rose); font-size: 0.85rem; margin-bottom: 1.2rem; padding-top: 1.5rem; }
+
+  .testi-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.98rem;
+    font-style: italic;
+    color: var(--brown);
+    line-height: 1.75;
+    margin-bottom: 1.5rem;
+  }
+
+  .testi-author {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+  }
+
+  /* CONTACT */
+  .contact-section {
+    background: var(--sage-pale);
+    padding: 7rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7rem;
+    align-items: start;
+  }
+
+  .contact-items { display: flex; flex-direction: column; gap: 1.8rem; margin-top: 2.5rem; }
+
+  .c-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+
+  .c-icon {
+    width: 42px; height: 42px;
+    background: var(--sage);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+  }
+
+  .c-label { font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--sage-dark); margin-bottom: 0.25rem; }
+  .c-val { font-size: 0.9rem; color: var(--brown); }
+  .c-val a { color: var(--brown); text-decoration: none; }
+  .c-val a:hover { color: var(--sage-dark); }
+
+  .social-row { display: flex; gap: 0.8rem; margin-top: 2rem; }
+
+  .soc-btn {
+    width: 40px; height: 40px;
+    border: 1.5px solid var(--sage);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--sage-dark);
+    transition: all 0.2s;
+  }
+
+  .soc-btn:hover { background: var(--sage); color: var(--white); }
+
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.1rem; }
+  .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-label { font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
+
+  .form-input, .form-select, .form-textarea {
+    background: var(--white);
+    border: 1px solid var(--champagne);
+    padding: 0.85rem 1rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.88rem;
+    color: var(--brown);
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+    border-radius: 2px;
+  }
+
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--sage); }
+  .form-textarea { resize: vertical; min-height: 110px; }
+
+  /* FOOTER */
+  footer { background: var(--brown); padding: 4rem 5rem 2rem; }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .f-logo { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--ivory); margin-bottom: 1rem; }
+  .f-logo span { font-style: italic; color: var(--champagne); }
+  .f-desc { font-size: 0.82rem; font-weight: 300; color: rgba(250,248,244,0.45); line-height: 1.85; max-width: 240px; }
+  .f-heading { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--champagne); margin-bottom: 1.2rem; }
+  .f-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .f-links a { font-size: 0.82rem; font-weight: 300; color: rgba(250,248,244,0.45); text-decoration: none; transition: color 0.2s; }
+  .f-links a:hover { color: var(--champagne); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    color: rgba(250,248,244,0.3);
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-left > * { opacity: 0; animation: fadeUp 0.7s ease forwards; }
+  .hero-tag   { animation-delay: 0.1s; }
+  .hero h1    { animation-delay: 0.25s; }
+  .hero-sub   { animation-delay: 0.4s; }
+  .hero-btns  { animation-delay: 0.55s; }
+  .hero-stats { animation-delay: 0.7s; }
+
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { padding: 3rem 2rem; }
+    .hero h1 { font-size: 3rem; }
+    .hero-right { height: 260px; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
+    .section, .events-section, .packages-section, .testimonials-section { padding: 4rem 2rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .events-grid { grid-template-columns: 1fr 1fr; }
+    .packages-grid { grid-template-columns: 1fr; }
+    .pkg-card.featured-pkg { grid-column: span 1; grid-template-columns: 1fr; gap: 2rem; }
+    .about-section { grid-template-columns: 1fr; padding: 4rem 2rem; }
+    .about-imgs { height: 300px; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .contact-section { grid-template-columns: 1fr; padding: 4rem 2rem; gap: 3rem; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Lucidity <span>Africa</span> Events</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Nairobi's Boutique Event Planners</div>
+    <h1>Where Every<br>Event Becomes<br><em>a Memory</em></h1>
+    <p class="hero-sub">We are Joan and Njeri — sisters and the spirited duo behind Lucidity Africa Events. From safari elopements under Laikipia stars to elegant 300-guest weddings, we bring your vision to life with heart and precision.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Book a Consultation</a>
+      <a href="#packages" class="btn-outline">View Packages 2026</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">10+</div><div class="stat-label">Years in Business</div></div>
+      <div><div class="stat-num">5 ★</div><div class="stat-label">Google Reviews</div></div>
+      <div><div class="stat-num">500+</div><div class="stat-label">Events Executed</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-1"></div>
+    <div class="hero-img-2"></div>
+  </div>
+</section>
+
+<div class="ribbon">
+  <div class="ribbon-inner">
+    ✿ Weddings &nbsp;&nbsp;&nbsp; ✿ Corporate Events &nbsp;&nbsp;&nbsp; ✿ Birthday Parties &nbsp;&nbsp;&nbsp; ✿ Safari Elopements &nbsp;&nbsp;&nbsp; ✿ Graduation Parties &nbsp;&nbsp;&nbsp; ✿ Conferences &nbsp;&nbsp;&nbsp; ✿ Cultural Celebrations &nbsp;&nbsp;&nbsp; ✿ Event Décor &nbsp;&nbsp;&nbsp; ✿ Tent &amp; Furniture Hire &nbsp;&nbsp;&nbsp; ✿ Weddings &nbsp;&nbsp;&nbsp; ✿ Corporate Events &nbsp;&nbsp;&nbsp; ✿ Birthday Parties &nbsp;&nbsp;&nbsp; ✿ Safari Elopements &nbsp;&nbsp;&nbsp; ✿ Graduation Parties &nbsp;&nbsp;&nbsp; ✿ Conferences &nbsp;&nbsp;&nbsp; ✿ Cultural Celebrations &nbsp;&nbsp;&nbsp; ✿ Event Décor &nbsp;&nbsp;&nbsp; ✿ Tent &amp; Furniture Hire &nbsp;&nbsp;&nbsp;
+  </div>
+</div>
+
+<section class="section" id="services">
+  <div class="section-label">What We Offer</div>
+  <h2 class="section-title">A Complete <em>One-Stop</em> Events Experience</h2>
+  <p class="section-body">Over a decade perfecting our craft in Nairobi and across Kenya. We handle every detail — so you can show up and truly enjoy your event.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <div class="service-num">01</div>
+      <div class="service-name">Event Planning</div>
+      <p class="service-desc">From concept to closing, we manage every detail — venue selection, vendor coordination, budgets, timelines, on-the-day management and post-event wrap. You relax; we deliver.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌸</div>
+      <div class="service-num">02</div>
+      <div class="service-name">Event Décor</div>
+      <p class="service-desc">Personalised décor concepts built around your theme or crafted from scratch. Florals, linens, drapes, lighting, table styling, backdrops and bespoke props — all in one place.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🪑</div>
+      <div class="service-num">03</div>
+      <div class="service-name">Event Rentals</div>
+      <p class="service-desc">An expansive inventory of tents, Wimbledon chairs, bentwood chairs, tables, linens, napkins, vases, centrepieces and equipment — available for hire across Nairobi and beyond.</p>
+    </div>
+  </div>
+</section>
+
+<section class="events-section" id="events">
+  <div class="section-label">Events We Plan</div>
+  <h2 class="section-title">Every Occasion,<br><em>Perfectly Styled</em></h2>
+  <p class="section-body">Whether an intimate elopement under the African stars or a grand 300-guest celebration, every event receives the same obsessive attention to detail.</p>
+  <div class="events-grid">
+    <div class="event-card">
+      <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80');"></div>
+      <div class="event-overlay">
+        <div class="event-name">Weddings</div>
+        <div class="event-sub">Garden · Safari · Elopement</div>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80');"></div>
+      <div class="event-overlay">
+        <div class="event-name">Corporate Events</div>
+        <div class="event-sub">Conferences · AGMs · Team Days</div>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80');"></div>
+      <div class="event-overlay">
+        <div class="event-name">Private Parties</div>
+        <div class="event-sub">Birthdays · Graduations · Showers</div>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="event-img" style="background-image:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80');"></div>
+      <div class="event-overlay">
+        <div class="event-name">Cultural Events</div>
+        <div class="event-sub">Traditional · Religious · Heritage</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="packages-section" id="packages">
+  <div class="section-label">2026 Pricing</div>
+  <h2 class="section-title">Transparent Packages,<br><em>Exceptional Value</em></h2>
+  <p class="section-body">Every package includes our signature coordination team and full rentals inventory. Bespoke quotes always available.</p>
+
+  <div class="packages-grid">
+    <div class="pkg-card featured-pkg">
+      <div>
+        <div class="pkg-badge">Most Popular</div>
+        <div class="pkg-type">Full Wedding Planning</div>
+        <div class="pkg-name">Wedding Packages 2026</div>
+        <div class="pkg-row"><span class="pkg-tier">Dove — 200 to 300 guests</span><span class="pkg-price">KES 299K – 399K</span></div>
+        <div class="pkg-row"><span class="pkg-tier">Swan — 200 to 300 guests</span><span class="pkg-price">KES 499K – 599K</span></div>
+        <div class="pkg-row"><span class="pkg-tier">Peahen — 200 to 300 guests</span><span class="pkg-price">KES 699K – 799K</span></div>
+        <br><a href="#contact" class="btn-primary">Enquire Now</a>
+      </div>
+      <div>
+        <div class="pkg-type" style="margin-bottom:0.8rem;">Package Includes</div>
+        <ul class="pkg-includes">
+          <li>Venue selection &amp; liaison</li>
+          <li>Full thematic décor concept &amp; execution</li>
+          <li>Vendor sourcing &amp; management</li>
+          <li>Detailed event layout &amp; run-of-day</li>
+          <li>On-the-day coordination team</li>
+          <li>Bridal suite setup &amp; styling</li>
+          <li>Post-event breakdown &amp; collection</li>
+        </ul>
+      </div>
+      <div>
+        <div class="pkg-type" style="margin-bottom:0.8rem;">Available Themes</div>
+        <ul class="pkg-includes">
+          <li>Tropical coastal celebration</li>
+          <li>Safari &amp; bush adventure</li>
+          <li>Elopement — intimate &amp; wild</li>
+          <li>Traditional Kenyan ceremony</li>
+          <li>Champagne, sage &amp; ivory palette</li>
+          <li>Dusty rose &amp; florals</li>
+          <li>Fully custom theme — just ask!</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pkg-card">
+      <div class="pkg-type">Celebrations</div>
+      <div class="pkg-name">Birthday Packages</div>
+      <div class="pkg-row"><span class="pkg-tier">20 guests</span><span class="pkg-price">KES 50,000</span></div>
+      <div class="pkg-row"><span class="pkg-tier">50 guests</span><span class="pkg-price">KES 85,000</span></div>
+      <div class="pkg-row"><span class="pkg-tier">100 guests</span><span class="pkg-price">KES 120,000</span></div>
+      <ul class="pkg-includes">
+        <li>Tent setup &amp; seating</li>
+        <li>Thematic décor for all ages</li>
+        <li>Essential party rentals</li>
+        <li>Custom theme — any style</li>
+      </ul>
+    </div>
+
+    <div class="pkg-card">
+      <div class="pkg-type">Academic Milestones</div>
+      <div class="pkg-name">Graduation Packages</div>
+      <div class="pkg-row"><span class="pkg-tier">50 guests</span><span class="pkg-price">KES 65,000</span></div>
+      <div class="pkg-row"><span class="pkg-tier">100 guests</span><span class="pkg-price">KES 100,000</span></div>
+      <ul class="pkg-includes">
+        <li>Tents, seating &amp; décor</li>
+        <li>Essential rentals included</li>
+        <li>Celebratory colour styling</li>
+        <li>Customisable theme</li>
+      </ul>
+    </div>
+
+    <div class="pkg-card">
+      <div class="pkg-type">Business Events</div>
+      <div class="pkg-name">Conference Packages</div>
+      <p style="font-size:0.83rem; color:var(--muted); line-height:1.8; margin-bottom:1rem;">Custom pricing based on venue, duration and requirements.</p>
+      <ul class="pkg-includes">
+        <li>Light breakfast for early arrivals</li>
+        <li>Tea breaks with snacks</li>
+        <li>Buffet lunch &amp; refreshments</li>
+        <li>Audio-visual equipment setup</li>
+        <li>Stationery — notepads, pens, flip charts</li>
+        <li>Multi-day packages available</li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="margin-top:2rem; background:var(--white); border-left:3px solid var(--sage); border-radius:2px; padding:2rem 2.5rem;">
+    <p style="font-family:'Playfair Display',serif; font-size:1.05rem; font-style:italic; color:var(--brown); margin-bottom:0.5rem;">"We recognise that one size doesn't fit all — we'll create a bespoke package built precisely to your needs and budget."</p>
+    <p style="font-size:0.75rem; letter-spacing:0.08em; color:var(--muted);">— Joan &amp; Njeri, Co-Founders · lucidityafrica.com</p>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-imgs">
+    <div class="about-img-main"></div>
+    <div class="about-img-accent"></div>
+    <div class="about-badge">
+      <div class="about-badge-num">10+</div>
+      <div class="about-badge-label">years of<br>magic</div>
+    </div>
+  </div>
+  <div>
+    <div class="section-label">Our Story</div>
+    <h2 class="section-title">Two Sisters,<br><em>One Beautiful Dream</em></h2>
+    <p class="section-body">It started on 4 September 2012 with a 40th birthday bash. Joan and Njeri showed up with heart, hustle and highlighters — and somehow pulled off something magical. That was event one.</p>
+    <p class="section-body">Since then, we've planned everything from dreamy elopements under Laikipia stars to bold corporate activations and 300-guest weddings at La Mada Hotel Nairobi. We listen deeply, plan obsessively, and deliver beautifully. Our clients become family.</p>
+    <div class="founders">
+      <div class="founder">
+        <div class="founder-av">J</div>
+        <div>
+          <div class="founder-name">Joan</div>
+          <div class="founder-role">Lead Planner &amp; Co-Founder</div>
+        </div>
+      </div>
+      <div class="founder">
+        <div class="founder-av">N</div>
+        <div>
+          <div class="founder-name">Njeri</div>
+          <div class="founder-role">Décor Director &amp; Co-Founder</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials-section">
+  <div class="section-label">Client Love</div>
+  <h2 class="section-title">What Our Clients Say</h2>
+  <p style="font-size:0.85rem; color:var(--muted); margin-bottom:0;">5.0 ★★★★★ on Google · Nairobi, Kenya</p>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">I was able to host a successful event — thanks to Lucidity Africa! I will definitely be needing their services again. Highly recommend!!</p>
+      <div class="testi-author">Ayomide Adeniji</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Their expertise was the perfect fit for my daughter's wedding. They made all our dreams for the perfect reception happen. Very professional, caring and understanding throughout.</p>
+      <div class="testi-author">Stevan Kay</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">They listen to what you want and advise where necessary. A true one-stop shop that gives you value for your money. Highly professional team.</p>
+      <div class="testi-author">Sammy Kamau</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div>
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Let's Create Something <em>Beautiful Together</em></h2>
+    <p class="section-body">Ready to start planning? Reach out and we'll respond promptly. Open Monday to Friday, 9am – 5pm.</p>
+    <div class="contact-items">
+      <div class="c-item">
+        <div class="c-icon">📞</div>
+        <div><div class="c-label">Call or WhatsApp</div><div class="c-val"><a href="tel:+254721771185">+254 721 771 185</a></div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">✉️</div>
+        <div><div class="c-label">Email</div><div class="c-val"><a href="mailto:hello@lucidityafrica.com">hello@lucidityafrica.com</a></div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">📍</div>
+        <div><div class="c-label">Location</div><div class="c-val">Nairobi, Kenya · Events Nairobi-wide &amp; beyond</div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">🕐</div>
+        <div><div class="c-label">Hours</div><div class="c-val">Monday – Friday, 9:00 am – 5:00 pm</div></div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="https://instagram.com/lucidityafrica" target="_blank" class="soc-btn">📸</a>
+      <a href="https://facebook.com/lucidityafricaevents" target="_blank" class="soc-btn">👥</a>
+      <a href="https://tiktok.com/@lucidityafricaevents" target="_blank" class="soc-btn">🎵</a>
+      <a href="https://linkedin.com/company/lucidity-africa-ltd" target="_blank" class="soc-btn">💼</a>
+      <a href="https://wa.me/254721771185" target="_blank" class="soc-btn">💬</a>
+    </div>
+  </div>
+
+  <div>
+    <div class="form-row-2">
+      <div class="form-group">
+        <label class="form-label">Your Name</label>
+        <input type="text" class="form-input" placeholder="Full name">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Phone / WhatsApp</label>
+        <input type="tel" class="form-input" placeholder="+254 ...">
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Email Address</label>
+      <input type="email" class="form-input" placeholder="your@email.com">
+    </div>
+    <div class="form-group">
+      <label class="form-label">Type of Event</label>
+      <select class="form-select">
+        <option value="">Select event type</option>
+        <option>Wedding</option>
+        <option>Corporate Event</option>
+        <option>Birthday Party</option>
+        <option>Graduation Party</option>
+        <option>Conference / Meeting</option>
+        <option>Cultural / Traditional Celebration</option>
+        <option>Safari / Destination Elopement</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-row-2">
+      <div class="form-group">
+        <label class="form-label">Event Date</label>
+        <input type="date" class="form-input">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Expected Guests</label>
+        <select class="form-select">
+          <option value="">Number of guests</option>
+          <option>Under 50</option>
+          <option>50 – 100</option>
+          <option>100 – 200</option>
+          <option>200 – 300</option>
+          <option>300+</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Tell Us About Your Vision</label>
+      <textarea class="form-textarea" placeholder="Describe your dream event — theme, colour palette, style, any special requirements..."></textarea>
+    </div>
+    <button class="btn-primary" style="width:100%; padding:1rem; font-size:0.82rem;" onclick="alert('Thank you! Joan & Njeri will be in touch very soon ✿')">Send Enquiry ✿</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="f-logo">Lucidity <span>Africa</span> Events</div>
+      <p class="f-desc">Boutique event planning in Nairobi, Kenya. Weddings, corporate events, private parties and beyond — crafted with love since 2012.</p>
+    </div>
+    <div>
+      <div class="f-heading">Services</div>
+      <ul class="f-links">
+        <li><a href="#services">Event Planning</a></li>
+        <li><a href="#services">Event Décor</a></li>
+        <li><a href="#services">Event Rentals</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-heading">Events</div>
+      <ul class="f-links">
+        <li><a href="#events">Weddings</a></li>
+        <li><a href="#events">Corporate</a></li>
+        <li><a href="#events">Private Parties</a></li>
+        <li><a href="#events">Conferences</a></li>
+        <li><a href="#events">Cultural Events</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-heading">Contact</div>
+      <ul class="f-links">
+        <li><a href="tel:+254721771185">+254 721 771 185</a></li>
+        <li><a href="mailto:hello@lucidityafrica.com">hello@lucidityafrica.com</a></li>
+        <li><a href="https://instagram.com/lucidityafrica">@lucidityafrica</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Lucidity Africa Ltd. All rights reserved. Nairobi, Kenya.</span>
+    <span style="font-family:'Playfair Display',serif; font-style:italic;">"Making magic out of moments since 2012."</span>
+  </div>
+</footer>
+
+
+
+
+<!-- WATERMARK & PROTECTION OVERLAY -->
+<style>
+  /* Diagonal repeating watermark across entire page */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    pointer-events: none;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 120px,
+      rgba(0,0,0,0.018) 120px,
+      rgba(0,0,0,0.018) 121px
+    );
+  }
+
+  .wm-layer {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  .wm-text {
+    position: absolute;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgba(92, 74, 58, 0.13);
+    white-space: nowrap;
+    letter-spacing: 0.08em;
+    transform: rotate(-35deg);
+    user-select: none;
+  }
+
+  /* Top sticky banner */
+  .wm-banner {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 10000;
+    background: #5C4A3A;
+    color: #FAF8F4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.65rem 2rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+  }
+
+  .wm-banner-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .wm-lock-icon {
+    background: #A8B89A;
+    color: #fff;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.75rem;
+    flex-shrink: 0;
+  }
+
+  .wm-banner strong { color: #EAD9BE; }
+
+  .wm-banner-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .wm-cta {
+    background: #A8B89A;
+    color: #fff;
+    padding: 0.4rem 1.1rem;
+    border-radius: 2px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .wm-price {
+    color: #EAD9BE;
+    font-weight: 500;
+    font-size: 0.82rem;
+    letter-spacing: 0.05em;
+  }
+
+  /* Push nav down to account for banner */
+  nav { top: 44px !important; }
+
+  /* Right-side floating CTA */
+  .wm-float {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    transform-origin: right center;
+    z-index: 10000;
+    background: #A8B89A;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.2rem;
+    cursor: pointer;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+    white-space: nowrap;
+    border: none;
+    outline: none;
+  }
+
+  /* Block right-click and text selection */
+  body {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+  }
+
+  /* Bottom footer watermark bar */
+  .wm-footer-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    z-index: 10000;
+    background: rgba(92,74,58,0.92);
+    backdrop-filter: blur(8px);
+    color: rgba(250,248,244,0.7);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+    padding: 0.45rem 1rem;
+  }
+
+  .wm-footer-bar span { color: #A8B89A; font-weight: 500; }
+</style>
+
+<!-- Top banner -->
+<div class="wm-banner">
+  <div class="wm-banner-left">
+    <div class="wm-lock-icon">🔒</div>
+    <span>This is a <strong>DEMO PREVIEW</strong> — designed exclusively for Lucidity Africa Events. Not for distribution.</span>
+  </div>
+  <div class="wm-banner-right">
+    <span class="wm-price">KES 20,000 to own this site</span>
+    <a href="https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Lucidity%20Africa%20Events%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%8C%BF" class="wm-cta" target="_blank">Claim Your Site →</a>
+  </div>
+</div>
+
+<!-- Diagonal watermarks tiled across page -->
+<div class="wm-layer" id="wmLayer"></div>
+
+<!-- Floating side tab -->
+<button class="wm-float" onclick="window.open('https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Lucidity%20Africa%20Events%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%8C%BF','_blank')">🔒 Demo Preview — Not Live</button>
+
+<!-- Bottom bar -->
+<div class="wm-footer-bar">
+  🔒 Protected Demo · To purchase this site call/WhatsApp <span><a href="https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Lucidity%20Africa%20Events%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%8C%BF" style="color:#A8B89A;text-decoration:none;" target="_blank">+254 745 882 043</a></span> · KES 20,000
+</div>
+
+<script>
+  // Tile watermark text across the whole page
+  (function() {
+    const layer = document.getElementById('wmLayer');
+    const cols = Math.ceil(window.innerWidth / 280) + 2;
+    const rows = Math.ceil(window.innerHeight / 180) + 2;
+    for (let r = 0; r < rows + 8; r++) {
+      for (let c = 0; c < cols + 2; c++) {
+        const el = document.createElement('div');
+        el.className = 'wm-text';
+        el.textContent = '🔒 DEMO PREVIEW · NOT FOR REDISTRIBUTION';
+        el.style.left = (c * 320 - 80) + 'px';
+        el.style.top = (r * 160 - 80) + 'px';
+        layer.appendChild(el);
+      }
+    }
+  })();
+
+  // Disable right-click
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    return false;
+  });
+
+  // Disable common save shortcuts
+  document.addEventListener('keydown', function(e) {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 's' || e.key === 'u' || e.key === 'p')) {
+      e.preventDefault();
+      alert('🔒 This is a protected demo. To own this website, WhatsApp +254 745 882 043.');
+      return false;
+    }
+  });
+</script>
+
+</body>
+</html>
